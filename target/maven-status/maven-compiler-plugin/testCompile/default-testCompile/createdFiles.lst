@@ -1,0 +1,11 @@
+pages\BasePage.class
+tests\TextBoxTest.class
+pages\BrowserWindowsPage.class
+tests\BaseTest.class
+pages\AlertsPage.class
+pages\TextBoxPage.class
+pages\ButtonsPage.class
+utils\AllureAttachments.class
+tests\BrowserWindowsTest.class
+tests\ButtonsTest.class
+tests\AlertsTest.class

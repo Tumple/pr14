@@ -1,0 +1,1 @@
+{headless=false, java.version=25.0.2, browser=chrome, os.name=Windows 11}
